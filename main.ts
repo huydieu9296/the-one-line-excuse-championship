@@ -1,7 +1,9 @@
 // Validator for The One-Line Excuse Championship entry.
+// Validator for The One-Line Excuse Championship entry.
 // Reads entry.txt next to this file, checks it is a single line within
-// the 200-character limit, and writes it to the output directory.
-// The entry itself is the joke: a file, a backup, and a summary of neither.
+// the 140-character gate in the kit RULES, and writes it to the output
+// directory. The entry itself is the joke: a file, a backup, and a
+// summary of neither.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -18,8 +20,8 @@ if (text.includes("\n")) {
   console.error("entry must be a single line");
   process.exit(1);
 }
-if (text.length > 200) {
-  console.error(`entry is ${text.length} characters, over the 200 limit`);
+if (text.length > 140) {
+  console.error(`entry is ${text.length} characters, over the 140 limit`);
   process.exit(1);
 }
 if (!/[.!?]$/.test(text)) {
