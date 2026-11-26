@@ -1,0 +1,1 @@
+{"description":"The ultimate one-line excuse — make.fun bounty entry","keywords":["makefun","one-line-excuse"],"license":"MIT","name":"the-one-line-excuse-championship","private":true,"scripts":{"start":"node main.ts","validate":"node main.ts"},"type":"module","version":"1.0.0"}
